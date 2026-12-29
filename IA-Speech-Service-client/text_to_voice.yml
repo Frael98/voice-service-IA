@@ -5,12 +5,15 @@ info:
 
 http:
   method: POST
-  url: http://localhost:8000/text-to-voice
+  url: http://localhost:8000/v1/speech/text-to-voice
   body:
     type: json
     data: |-
       {
-        "text": "Hola ."
+        "text": "Y el corazón no tiene cara.
+                      Y te prometo que lo nuestro nunca va a terminar.
+                      Y el amor vive en el alma.
+                      Ni con un deseo, sabes que nada de ti irá a cambiar."
       }
   auth: inherit
 
