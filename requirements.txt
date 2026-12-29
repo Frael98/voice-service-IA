@@ -15,3 +15,9 @@ passlib[bcrypt]
 pytest
 pytest-asyncio
 httpx
+pytest-cov
+
+# Stress Test
+locust
+# Limiter
+slowapi
